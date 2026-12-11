@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" width="100%" alt="Milkyway1yy · A learning journey in AI" />
 
-<p align="center"><b>南京大学 · 智能科学与技术 · 本科二年级</b><br/><sub>Exploring deep learning through code, experiments, and curiosity.</sub></p>
+<p align="center"><b>南京大学 · 智能科学与技术 · 本科二年级</b></p>
 
 ---
 
@@ -43,14 +43,6 @@ Hi, I'm **Milkyway1yy**, a sophomore studying **Intelligent Science and Technolo
 **01 — Foundations** · D2L 中文 v2，已完成学习。  
 **02 — Implementation** · 用 PyTorch 实现图像去噪与小型 Transformer。  
 **03 — Experiments** · 从合成数据验证走向真实数据、基线比较和误差分析。
-
-### Working notes / 实践原则
-
-- 记录实际运行结果与实验条件。
-- 让训练过程可复现，让模型行为可解释。
-- 用失败样例寻找下一步问题。
-
-<sub>Projects are AI-assisted learning implementations. Their READMEs document the experimental scope and limitations.</sub>
 
 ---
 <p align="center"><sub>One concept. One experiment. One step further.</sub></p>
